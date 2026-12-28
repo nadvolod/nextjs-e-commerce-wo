@@ -64,7 +64,7 @@ In this workshop you will learn the latest and greatest AI tools and techniques 
 
 <!-- Profile photo will be added later - see graphics/README.md -->
 
-- 🔭 I'm the Chief Engineer at [Ultimate QA](https://ultimateqa.com/consulting)
+- 🔭 I'm a Staff Developer Advocate at Temporal and the founder of [UltimateQA](https://ultimateqa.com/consulting)
 - 💬 Ask me about environmentalism, veganism, test automation, and fitness
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm a Ukrainian, Russian, Jew that was born in Uzbekistan and raised in US 🤯
